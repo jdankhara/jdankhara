@@ -50,7 +50,7 @@ My interests include Linux system administration, HPC infrastructure, networking
 ### 🤝 Connect With Me
 
 - **GitHub:** https://github.com/jdankhara
-- **LinkedIn:** [Connect with me on LinkedIn](YOUR_LINKEDIN_URL)
+- **LinkedIn:** www.linkedin.com/in/jaydip-dankhara-4453a13a1
 
 ---
 
